@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinária Chinesa</title>
+</head>
+<body>
+    <header>
+        <h1>Culinária Chinesa e suas peculiaridades</h1>
+        <p>A culinária chinesa é celebrada mundialmente por sua rica diversidade, sabores complexos e significado cultural. No entanto, apesar de sua popularidade, existem vários equívocos comuns que os estrangeiros costumam ter sobre a comida chinesa. Não acredite em tudo que você ouve! Você pode ter ouvido falar de opções de carne “estranhas” na culinária chinesa, no entanto, seria difícil encontrar uma refeição com amados amigos peludos ou criaturas rastejantes. Embora alguns alimentos possam estar fora da sua zona de conforto (por exemplo, pés de galinha ou orelha de porco), na tradição culinária chinesa, esses ingredientes são valorizados por seu sabor, textura e benefícios nutricionais. Mas não se preocupe! É improvável que você encontre esses alimentos na mesa de jantar da escola.</p>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Curiosidades da Culinária Chinesa</h2>
+            <p>Para o povo chinês, o ato de comer vai além de uma atividade social e necessária. Trata-se de algo que serve de base para toda a sua cultura. Essa relação tem muito a ver com os tempos antigos em que imperadores iam até os picos sagrados ou os templos para pedir boas colheitas para deuses e espíritos.</p>
+        </section>
+        
+        <section>
+            <h2>Conceito dos cinco elementos</h2>
+            <ul>
+                <li>madeira</li>
+                <li>metal</li>
+                <li>fogo</li>
+                <li>terra</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Livros Recomendados</h2>
+            <table border="1">
+                <tr>
+                    <th>CulináriSa Chinesa</th>
+                    <th>Yan-kit So</th>
+                    <th>culinária</th>
+                </tr>
+            </table>
+        </section>
+        
+        <section>
+            <h2>Entre em Contato</h2>
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome"><br><br>
+                
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+                
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="4" cols="50"></textarea><br><br>
+                
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Desenvolvido por [Priscilla Assis] - 2025</p>
+    </footer>
+</body>
+</html>
